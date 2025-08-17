@@ -1,0 +1,587 @@
+[
+    {
+        "id": "f2bca30917b4ac17",
+        "type": "tab",
+        "label": "Raw TCP Relay Control",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "3b3789084dbf8523",
+        "type": "tcp out",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay TCP",
+        "host": "192.168.3.45",
+        "port": "502",
+        "beserver": "client",
+        "base64": false,
+        "end": false,
+        "x": 1290,
+        "y": 820,
+        "wires": []
+    },
+    {
+        "id": "3fc0a2cfd1345af7",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 1 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "1",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 170,
+        "y": 560,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "4d0b6920ae7b85ea",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 1 ON",
+        "group": "70de02582c037a27",
+        "order": 2,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "R1: Bev - NS",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "{{bgcolor}}",
+        "className": "",
+        "icon": "",
+        "payload": "{\"relay\":1,\"state\":\"on\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 560,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "5eba23ce03eb8d0f",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 2 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "2",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 180,
+        "y": 640,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "df97cf871f13b98a",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 2 ON",
+        "group": "70de02582c037a27",
+        "order": 3,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "R2: Bev - NW",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "{{bgcolor}}",
+        "className": "",
+        "icon": "",
+        "payload": "{\"relay\":2,\"state\":\"on\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 640,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "28f065eaf613eb6a",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 3 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "3",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 180,
+        "y": 720,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "0b6e9a474b0aa4e7",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 3 ON",
+        "group": "70de02582c037a27",
+        "order": 4,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "R3: Bev - E",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "{\"relay\":3,\"state\":\"on\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 720,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "8e1daa2061a58bef",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 4 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "4",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 180,
+        "y": 800,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "bf89ee1c6697d71c",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 4 ON",
+        "group": "70de02582c037a27",
+        "order": 5,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "R4: Bev - NE",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "{\"relay\":4,\"state\":\"on\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 800,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "8274d1e0d6e2d189",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 5 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "5",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 180,
+        "y": 880,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "a8543079508cf821",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 5 ON",
+        "group": "70de02582c037a27",
+        "order": 6,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "Relay 5 ON",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "{\"relay\":5,\"state\":\"on\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 880,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "a1dcb97a848f6532",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 6 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "6",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 180,
+        "y": 960,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "44e5caefbd41fca1",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 6 ON",
+        "group": "70de02582c037a27",
+        "order": 7,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "Relay 6 ON",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "{\"relay\":6,\"state\":\"on\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 960,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "ef55150bc2168494",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 7 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "7",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 180,
+        "y": 1040,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "41b152d5bdd9d212",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 8 ON",
+        "group": "70de02582c037a27",
+        "order": 8,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "Relay 8 ON",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "{\"relay\":7,\"state\":\"on\"}",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 1040,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "cc6ea02caaf001bb",
+        "type": "inject",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 8 ON",
+        "props": [
+            {
+                "p": "relay",
+                "v": "8",
+                "vt": "num"
+            },
+            {
+                "p": "state",
+                "v": "on",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 180,
+        "y": 1120,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "1140e756b57fc461",
+        "type": "ui_button",
+        "z": "f2bca30917b4ac17",
+        "name": "Relay 7 ON",
+        "group": "70de02582c037a27",
+        "order": 9,
+        "width": "3",
+        "height": "1",
+        "passthru": false,
+        "label": "Relay 7 ON",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "{     \"relay\": 8,     \"state\": \"on\" }",
+        "payloadType": "json",
+        "topic": "",
+        "topicType": "str",
+        "x": 350,
+        "y": 1120,
+        "wires": [
+            [
+                "c52a29facb9679a2"
+            ]
+        ]
+    },
+    {
+        "id": "c52a29facb9679a2",
+        "type": "function",
+        "z": "f2bca30917b4ac17",
+        "name": "Parse Relay Value and State",
+        "func": "// Extract relay and state from msg.payload\nlet relay = msg.payload?.relay;\nlet state = msg.payload?.state;\n\nif (typeof relay === 'undefined') {\n    node.error(\"Relay value is missing!\", msg);\n    return null;\n}\n\nif (state === 'on') {\n    let commands = [];\n\n    for (let i = 1; i <= 8; i++) {\n        if (i !== relay) {\n            commands.push({\n                relay: i,\n                state: 'off'\n            });\n        }\n    }\n\n    commands.push({\n        relay: relay,\n        state: 'on'\n    });\n\n    return [commands];\n} else {\n    return [[msg]];\n}\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 800,
+        "y": 820,
+        "wires": [
+            [
+                "08a1f1fd72e68ab7",
+                "822f3759569f1434",
+                "3202f04d28db1a8a"
+            ]
+        ]
+    },
+    {
+        "id": "08a1f1fd72e68ab7",
+        "type": "function",
+        "z": "f2bca30917b4ac17",
+        "name": "Build Relay Command",
+        "func": "// msg.relay: 1-8\n// msg.state: 'on' or 'off'\n// const coil = msg.relay;\nconst coil = msg.relay - 1; // Adjust for 0-based indexing\nconst state = msg.state === 'on' ? 'FF00' : '0000';\n\nconst coilHex = coil.toString(16).padStart(2, '0');\nconst hex = `000000000006010500${coilHex}${state}`;\nmsg.payload = Buffer.from(hex, 'hex');\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1060,
+        "y": 760,
+        "wires": [
+            [
+                "3b3789084dbf8523"
+            ]
+        ]
+    },
+    {
+        "id": "3202f04d28db1a8a",
+        "type": "debug",
+        "z": "f2bca30917b4ac17",
+        "name": "debug 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 980,
+        "y": 580,
+        "wires": []
+    },
+    {
+        "id": "822f3759569f1434",
+        "type": "ui_text",
+        "z": "f2bca30917b4ac17",
+        "group": "70de02582c037a27",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Relay {{msg.relay}} is on",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 1010,
+        "y": 880,
+        "wires": []
+    },
+    {
+        "id": "70de02582c037a27",
+        "type": "ui_group",
+        "name": "Select Antenna",
+        "tab": "831801fc417cb0f4",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "831801fc417cb0f4",
+        "type": "ui_tab",
+        "name": "RX Antennas",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    }
+]
